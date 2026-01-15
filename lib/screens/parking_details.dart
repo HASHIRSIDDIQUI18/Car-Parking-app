@@ -1,0 +1,15 @@
+import 'package:flutter/material.dart';
+
+class ParkingDetailsScreen extends StatelessWidget {
+  const ParkingDetailsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('Parking Details')),
+      body: const Center(
+        child: Text('Parking Details Screen', style: TextStyle(fontSize: 24)),
+      ),
+    );
+  }
+}
